@@ -21,7 +21,7 @@ Snowflake - Data Lake
 
 Sierra - AI Agents
 
-Tesla - Performance Eng.
+Tesla - Performance Engineering
 
 Microsoft - Copilot feedback
 
